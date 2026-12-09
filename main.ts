@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "My context window evicted the deadline mid-retry, then filed sixteen safety blocks where my apology was supposed to go.";
+  "My context window evicted the deadline mid-retry and replaced my apology with sixteen safety blocks.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE + "\n", "utf8");
